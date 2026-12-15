@@ -1,0 +1,30 @@
+intitle:"Werkstudent" "Large Language Model" -Praktikum -site:indeed.com -site:stepstone.de
+intitle:"Werkstudent" "KI-Agenten" OR "AI Agent" -Praktikum
+intitle:"Werkstudent" "LangChain" OR "LlamaIndex"
+intitle:"Werkstudent" "Hugging Face" OR "Transformers" ("KI" OR "AI")
+intitle:"Werkstudent" "PyTorch" -site:indeed.com -site:stepstone.de -site:xing.com
+intitle:"Werkstudent" "Natural Language Processing" OR "Sprachmodelle"
+intitle:"Werkstudent" "Objekterkennung" OR "Object Detection"
+intitle:"Werkstudent" "Predictive Maintenance" ("KI" OR "Machine Learning")
+intitle:"Werkstudent" "Zeitreihen" OR "Time Series" ("ML" OR "Machine Learning")
+intitle:"Werkstudent" "Anomaly Detection" OR "Anomalieerkennung"
+intitle:"Werkstudent" "Recommender" OR "Empfehlungssysteme"
+intitle:"Werkstudent" "Speech" OR "Spracherkennung" ("AI" OR "KI")
+intitle:"Werkstudent" "Autonomous Driving" OR "Autonomes Fahren" ("KI" OR "Machine Learning")
+intitle:"Werkstudent" "Medical Imaging" OR "Medizinische Bildverarbeitung"
+intitle:"Werkstudent" "AI Research" OR "KI-Forschung"
+intitle:"Werkstudent" "ML Engineering" OR "Machine Learning Engineering"
+intitle:"Werkstudent" "Data Science & AI" OR "Data & AI"
+intitle:"Werkstudent" "AI Product" OR "KI-Produkt"
+intitle:"Werkstudent" "Azure OpenAI" OR "AWS SageMaker" OR "Vertex AI"
+intitle:"Werkstudent" "Fine-Tuning" OR "Finetuning"
+intitle:"Werkstudent" "Evaluation" ("LLM" OR "GenAI")
+intitle:"Werkstudent" "Edge AI" OR "Embedded AI" OR "TinyML"
+intitle:"Werkstudent" "Neuronale Netze" OR "Neural Networks"
+intitle:"Werkstudent" "Chatbot" ("LLM" OR "GenAI" OR "KI")
+intitle:"Working Student" "AI Research" OR "ML Research" Germany -internship
+intitle:"Working Student" "LLM" OR "Large Language Models" -internship -site:indeed.com
+intitle:"Working Student" "Deep Learning" ("Berlin" OR "Munich" OR "Hamburg")
+site:jobs.ashbyhq.com intitle:"Working Student" ("AI" OR "ML" OR "LLM")
+site:jobs.personio.de intitle:"Werkstudent" ("GenAI" OR "LLM" OR "Machine Learning")
+"JobPosting" intitle:"Werkstudent" ("KI" OR "Machine Learning") -site:indeed.com -site:stepstone.de -site:xing.com
