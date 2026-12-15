@@ -1,0 +1,155 @@
+=====================================================================
+ GOOGLE DORKS - WERKSTUDENT JOBS IN MACHINE LEARNING / AI
+ Version 2 - improved from a test run of 168 results (2026-12-14)
+=====================================================================
+What the test showed:
+  + intitle:"Werkstudent" + a SPECIFIC ML term   -> best results (70-90%)
+  - inurl:careers / inurl:jobs                    -> generic career pages
+  - "Data" / "Business Intelligence" / "Analytics" -> not ML jobs
+  - Indeed / StepStone / XING                      -> mostly search pages,
+                                                      not single job ads
+Marks:  [TESTED x/y] = real ML job ads / results in the test run
+        [NEW]        = not tested yet
+
+Tip: Google "Tools" -> "Past week" for fresh jobs.
+Tip: Add the NO-AGGREGATOR filter (section 7) to get only company ads.
+
+
+---------------------------------------------------------------------
+ 1. TOP DORKS (tested, best results - start here)
+---------------------------------------------------------------------
+intitle:"Werkstudent" "Generative AI" OR "GenAI"                       [TESTED 8/9]
+intitle:"Werkstudent" "MLOps"                                          [TESTED 7/9]
+intitle:"Werkstudent" "Künstliche Intelligenz"                         [TESTED 6/8]
+intitle:"Werkstudent" ("Machine Learning" OR "Deep Learning") -Praktikum  [TESTED 7/10]
+"Werkstudent" "LLM" OR "Large Language Models" "Python"                [TESTED 7/10]
+intitle:"Werkstudent" ("Computer Vision" OR "NLP" OR "LLM")            [TESTED 4/6]
+"Werkstudent (m/w/d)" "Machine Learning"                               [TESTED 3/4]
+
+
+---------------------------------------------------------------------
+ 2. MORE SPECIFIC ML TERMS (same winning pattern: intitle + ML term)
+---------------------------------------------------------------------
+intitle:"Werkstudent" "Agentic AI" OR "AI Agents"                      [NEW]
+intitle:"Werkstudent" "RAG" OR "Retrieval Augmented Generation"        [NEW]
+intitle:"Werkstudent" "KI-Entwicklung" OR "KI Entwicklung"             [NEW]
+intitle:"Werkstudent" "AI Engineering" OR "AI Engineer"                [NEW]
+intitle:"Werkstudent" "Applied AI" OR "Applied Machine Learning"       [NEW]
+intitle:"Werkstudent" "Reinforcement Learning"                         [NEW]
+intitle:"Werkstudent" "Bildverarbeitung" OR "Image Processing"         [NEW]
+intitle:"Werkstudent" "Data Science" ("KI" OR "Machine Learning")      [NEW]
+intitle:"Werkstudent" "Prompt Engineering" OR "LLM Engineering"        [NEW]
+intitle:"Werkstudent" "Robotics" ("AI" OR "Machine Learning")          [NEW]
+intitle:"Werkstudierende" ("KI" OR "Machine Learning")                 [NEW]
+intitle:"Werkstudent*in" ("KI" OR "AI" OR "Machine Learning")          [NEW]
+
+
+---------------------------------------------------------------------
+ 3. ENGLISH TITLES ("Working Student")
+---------------------------------------------------------------------
+"Working Student (m/f/d)" "Machine Learning"                           [TESTED 3/7]
+intitle:"Working Student" ("Machine Learning Engineer" OR "AI Engineer")  [TESTED 4/9]
+intitle:"Working Student" "Generative AI" OR "GenAI"                   [NEW]
+intitle:"Working Student" "MLOps" OR "LLM"                             [NEW]
+intitle:"Working Student" "Computer Vision" Germany                    [NEW]
+intitle:"Working Student" "Machine Learning" -internship -Praktikum    [NEW]
+
+
+---------------------------------------------------------------------
+ 4. COMPANY JOB SYSTEMS (only real single job ads)
+---------------------------------------------------------------------
+site:join.com "Working Student" "AI"                                   [TESTED 5/10]
+site:join.com intitle:"Werkstudent" ("KI" OR "Machine Learning")       [NEW]
+site:jobs.personio.de intitle:"Werkstudent" ("KI" OR "AI" OR "Machine Learning")  [NEW]
+site:jobs.personio.com intitle:"Werkstudent" "Machine Learning"        [NEW]
+site:jobs.lever.co intitle:"Working Student" ("AI" OR "Machine Learning")  [NEW]
+site:boards.greenhouse.io "Werkstudent" ("AI" OR "Machine Learning")   [NEW]
+site:job-boards.greenhouse.io "Working Student" "Machine Learning"      [NEW]
+site:jobs.ashbyhq.com ("Werkstudent" OR "Working Student") ("AI" OR "ML")  [NEW]
+site:apply.workable.com "Working Student" ("AI" OR "Machine Learning") [NEW]
+site:myworkdayjobs.com "Werkstudent" ("KI" OR "Machine Learning")      [NEW]
+site:jobs.smartrecruiters.com intitle:"Werkstudent" ("AI" OR "KI")     [NEW]
+site:umantis.com "Werkstudent" ("KI" OR "Machine Learning")            [NEW]
+site:dvinci-easy.com OR site:dvinci-hr.com "Werkstudent" "KI"          [NEW]
+site:softgarden.io intitle:"Werkstudent" ("KI" OR "Machine Learning")  [NEW]
+
+
+---------------------------------------------------------------------
+ 5. BIG COMPANIES (found real ML jobs in the test)
+---------------------------------------------------------------------
+site:careers.siemens-healthineers.com "Werkstudent" ("AI" OR "KI")     [NEW]
+site:jobs.siemens.com "Working Student" ("AI" OR "Machine Learning")   [NEW]
+site:bmwgroup.jobs "Werkstudent" ("KI" OR "Machine Learning")          [NEW]
+site:jobs.infineon.com "Working Student" ("AI" OR "Machine Learning")  [NEW]
+site:jobs.bundesdruckerei.de "Werkstudent" ("KI" OR "AI")              [NEW]
+site:soprasteria.de "Werkstudent" ("AI" OR "GenAI")                    [NEW]
+site:career.exxeta.com "Werkstudent" "AI"                              [NEW]
+site:jobs.sap.com "Working Student" ("AI" OR "Machine Learning")       [NEW]
+site:bosch.de "Werkstudent" ("KI" OR "Machine Learning")               [NEW]
+
+
+---------------------------------------------------------------------
+ 6. RESEARCH INSTITUTES (HiWi / Werkstudent)
+---------------------------------------------------------------------
+site:fraunhofer.de "Werkstudent" OR "Studentische Hilfskraft" ("KI" OR "Machine Learning")  [NEW]
+site:dfki.de "Studentische Hilfskraft" OR "HiWi" ("KI" OR "Machine Learning")  [NEW]
+site:dlr.de "Studentische Hilfskraft" OR "Werkstudent" "Machine Learning"  [NEW]
+site:helmholtz.de "Werkstudent" ("KI" OR "Machine Learning")           [NEW]
+"HiWi" OR "Studentische Hilfskraft" "Machine Learning" site:de         [NEW]
+
+
+---------------------------------------------------------------------
+ 7. FILTERS (add to the end of ANY dork above)
+---------------------------------------------------------------------
+NO-AGGREGATOR (only company job ads):
+  -site:indeed.com -site:stepstone.de -site:xing.com -site:glassdoor.de -site:linkedin.com -site:jooble.org
+
+Remove internships / theses:
+  -Praktikum -Pflichtpraktikum -Internship -Abschlussarbeit
+
+Remove off-topic jobs that showed up in the test:
+  -"Business Intelligence" -Marketing -Communications -Sales
+
+City:
+  "Berlin"  |  "München" OR "Munich"  |  "Hamburg"  |  "Köln"  |  "Stuttgart"  |  "Frankfurt"
+
+Remote:
+  ("remote" OR "Homeoffice" OR "hybrid")
+
+English only:
+  -"fließend Deutsch" -"sehr gute Deutschkenntnisse"
+
+Only recent:
+  after:2026-11-01
+
+
+---------------------------------------------------------------------
+ 8. EXAMPLE COMBOS (best dork + filters, ready to copy)
+---------------------------------------------------------------------
+intitle:"Werkstudent" "Generative AI" OR "GenAI" -site:indeed.com -site:stepstone.de -site:xing.com -site:glassdoor.de
+intitle:"Werkstudent" "MLOps" ("München" OR "Munich") -Praktikum
+intitle:"Werkstudent" ("Machine Learning" OR "Deep Learning") "Berlin" -Praktikum -site:indeed.com
+intitle:"Working Student" "Machine Learning" -"fließend Deutsch" -internship
+intitle:"Werkstudent" "Künstliche Intelligenz" ("remote" OR "Homeoffice")
+
+
+---------------------------------------------------------------------
+ 9. WERKSTUDENT + THESIS AFTERWARDS (common in ML)
+---------------------------------------------------------------------
+"Werkstudent" "mit anschließender Abschlussarbeit" ("KI" OR "Machine Learning")  [NEW]
+"Werkstudent" "Masterarbeit möglich" ("KI" OR "Machine Learning")      [NEW]
+"Working Student" "followed by master thesis" "Machine Learning"       [NEW]
+
+
+---------------------------------------------------------------------
+ REMOVED (tested badly - do NOT use)
+---------------------------------------------------------------------
+inurl:stellenanzeige "Werkstudent" "Business Intelligence"       0/9   BI is not ML
+inurl:jobs intitle:"Werkstudent" "Data" "Jetzt bewerben"         0/10  too broad
+inurl:stellenangebote "Werkstudent" "Data Analytics"             0/8   not ML
+inurl:careers intitle:"Working Student" "AI" Germany             0/4   generic career pages
+inurl:careers intitle:"Working Student" "Data Science" Germany   1/10  generic career pages
+inurl:karriere intitle:"Werkstudent" "Data Science"              0/1
+intitle:"Werkstudent*" "Data Scientist"                          2/8   mostly search pages
+"Werkstudent" "Python" "PyTorch" OR "TensorFlow"                 3/9   mostly search pages
+=====================================================================
